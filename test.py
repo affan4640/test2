@@ -1,0 +1,1 @@
+print ("ikan sepat ikan tongkol")
